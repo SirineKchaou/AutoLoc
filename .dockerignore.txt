@@ -11,7 +11,7 @@ mvnw
 mvnw.cmd
 
 Jenkinsfile
-README.md
+
 
 *.log
 .DS_Store
