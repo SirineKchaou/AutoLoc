@@ -1,0 +1,17 @@
+
+.git
+.gitignore
+.idea/
+.vscode/
+*.iml
+
+src/
+.mvn/
+mvnw
+mvnw.cmd
+
+Jenkinsfile
+README.md
+
+*.log
+.DS_Store
